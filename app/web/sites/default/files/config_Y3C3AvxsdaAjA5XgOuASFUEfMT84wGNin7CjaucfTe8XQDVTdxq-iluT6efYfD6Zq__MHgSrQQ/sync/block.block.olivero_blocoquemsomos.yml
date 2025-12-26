@@ -1,0 +1,23 @@
+uuid: 85015bc9-f3dd-4f46-a256-edbc10409b01
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:4a81d17f-3e7b-425c-8f5b-cab1a35ec83e'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_blocoquemsomos
+theme: olivero
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:4a81d17f-3e7b-425c-8f5b-cab1a35ec83e'
+settings:
+  id: 'block_content:4a81d17f-3e7b-425c-8f5b-cab1a35ec83e'
+  label: 'Bloco Quem Somos'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }
