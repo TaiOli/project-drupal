@@ -1,0 +1,10 @@
+uuid: a589ef04-d421-49d2-bd03-742c2d8da846
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: SAeixlV7Djy_Ggv_1P95TiqD4KUihA5icvU521tA84Y
+id: short
+label: 'Data curta padrão'
+locked: false
+pattern: 'j M Y - H:i'

@@ -1,0 +1,20 @@
+# Dependências
+/vendor/
+
+# Arquivos gerados
+/web/sites/default/files/
+/web/sites/default/settings.local.php
+
+# Banco de dados
+/db/
+
+# Cache e logs
+*.log
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

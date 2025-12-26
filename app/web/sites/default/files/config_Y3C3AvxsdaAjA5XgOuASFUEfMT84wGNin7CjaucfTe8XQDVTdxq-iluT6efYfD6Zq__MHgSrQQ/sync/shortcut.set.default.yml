@@ -1,0 +1,8 @@
+uuid: a3fa885b-9510-40ce-a090-a1a071b226ff
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: U5VlGjd_SfV0Qm_EfnaynOfc549cNscFAx48JfYoMRI
+id: default
+label: Padrão
